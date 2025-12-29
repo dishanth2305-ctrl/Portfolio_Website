@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title shown in browser tab -->
+    <title>Dishanth S | ECE Student Portfolio</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo/Brand name -->
+            <a href="#home" class="nav-logo">Dishanth S</a>
+            
+            <!-- Hamburger menu for mobile -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <!-- Navigation links -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <!-- Dark/Light mode toggle button -->
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <!-- Main heading with name -->
+            <h1 class="hero-title">
+                Hi, I'm <span class="highlight">Dishanth S</span>
+            </h1>
+            
+            <!-- Subtitle with branch info -->
+            <p class="hero-subtitle">Electronics and Communication Engineering Student</p>
+            
+            <!-- Short tagline -->
+            <p class="hero-tagline">1st Year Engineering Student | Aspiring Developer | Tech Enthusiast</p>
+            
+            <!-- Call to action buttons -->
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        
+        <!-- Decorative animated shapes -->
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ME SECTION ========== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <!-- Profile image placeholder -->
+                <div class="about-image">
+                    <div class="image-placeholder">DS</div>
+                </div>
+                
+                <!-- About text -->
+                <div class="about-text">
+                    <p>
+                        Hello! I'm <strong>Dishanth S</strong>, a passionate 1st year Electronics and 
+                        Communication Engineering (ECE) student. I'm currently exploring the exciting 
+                        world of technology and web development.
+                    </p>
+                    <p>
+                        As a beginner in the tech field, I'm enthusiastic about learning new programming 
+                        languages and understanding how web applications work. I believe in learning by 
+                        doing, which is why I work on small projects to strengthen my understanding.
+                    </p>
+                    <p>
+                        My current focus is on understanding web technologies like HTML, CSS, and 
+                        JavaScript, along with database concepts using SQL. I'm also interested in 
+                        cybersecurity and understanding how to build secure applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            
+            <div class="skills-grid">
+                <!-- HTML Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML</h3>
+                    <p>Building structured web pages with semantic HTML5 elements</p>
+                    <!-- Skill progress bar -->
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="70"></div>
+                    </div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                
+                <!-- SQL Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>SQL</h3>
+                    <p>Database queries, data manipulation, and understanding database security</p>
+                    <!-- Skill progress bar -->
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="60"></div>
+                    </div>
+                    <span class="skill-percent">60%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- SQL Injection Project Card -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🔐</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>SQL Injection</h3>
+                        <p class="project-description">
+                            A beginner-level explanation project that demonstrates how SQL Injection 
+                            attacks work on web applications. This project focuses on understanding 
+                            the vulnerability conceptually without any real hacking involved.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Educational</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">View Project</a>
+                            <a href="#" class="btn btn-small btn-outline">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Placeholder for future projects -->
+                <div class="project-card coming-soon">
+                    <div class="project-image">
+                        <div class="project-placeholder">🚀</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Coming Soon</h3>
+                        <p class="project-description">
+                            More exciting projects are on the way! Stay tuned for updates as I 
+                            continue learning and building new things.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Future</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS SECTION ========== -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            
+            <div class="cert-grid">
+                <!-- Placeholder certification cards -->
+                <div class="cert-card placeholder">
+                    <div class="cert-icon">📜</div>
+                    <h3>Certificate Title</h3>
+                    <p>Issuing Organization</p>
+                    <span class="cert-date">Coming Soon</span>
+                </div>
+                
+                <div class="cert-card placeholder">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Certificate Title</h3>
+                    <p>Issuing Organization</p>
+                    <span class="cert-date">Coming Soon</span>
+                </div>
+                
+                <div class="cert-card placeholder">
+                    <div class="cert-icon">🎓</div>
+                    <h3>Certificate Title</h3>
+                    <p>Issuing Organization</p>
+                    <span class="cert-date">Coming Soon</span>
+                </div>
+            </div>
+            
+            <p class="cert-note">* Certifications will be added as I complete them</p>
+        </div>
+    </section>
+
+    <!-- ========== RESUME SECTION ========== -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            
+            <div class="resume-content">
+                <div class="resume-preview">
+                    <div class="resume-icon">📄</div>
+                    <h3>Download My Resume</h3>
+                    <p>Get a detailed overview of my education, skills, and projects</p>
+                    
+                    <!-- Download button (links to resume page) -->
+                    <a href="resume.html" target="_blank" class="btn btn-primary btn-large">
+                        📥 View Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-content">
+                <!-- Contact information -->
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>Feel free to reach out for collaborations, questions, or just to say hello!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>dishanth.s@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>India</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Social media links -->
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact form -->
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Your Email *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+                        <span class="error-message" id="subject-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large">Send Message 📨</button>
+                    
+                    <!-- Success message (hidden by default) -->
+                    <div class="form-success" id="form-success">
+                        ✅ Thank you! Your message has been sent successfully.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Dishanth S. All rights reserved.</p>
+            <p>Made with ❤️ by a 1st Year ECE Student</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
